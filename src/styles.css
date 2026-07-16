@@ -14,12 +14,54 @@ body {
 }
 
 #content {
+    display: grid;
+    justify-content: center;
+}
+
+.home {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     margin-top: 20px;
     gap: 20px;
+    width: 100vw;
+}
+
+.menu {
+    display: grid;
+    grid-auto-rows: 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    row-gap: 20px;
+    width: 80vw;
+    margin-right: 20px;
+    background-color: rgb(241, 175, 243);
+    font-size: 1.3rem;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+    background-color: rgb(241, 175, 243);
+    padding: 20px;
+    width: 80vw;
+    border-radius: 10px;
+}
+
+.about > p {
+    font-size: 1.3rem;
+    text-align: center;
 }
 
 .image {
